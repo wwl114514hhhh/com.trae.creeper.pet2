@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "com.trae.creeper.pet2",
+    "restype": "quick_app",
+    "name": "饲养苦力怕",
+    "description": "一款小米手环10上的像素养成小游戏。\n\n把一颗蛋养成苦力怕：点“喂食”攒喂食值，形态会从蛋 → 幼年 → 成年一路进化，喂到高压形态还能解锁特殊外观。\n\n主界面有心情、稳定、喂食、经验四条状态，稳定值见底会直接爆炸。八种操作一键执行：冒险、喂食、建造、复活、合成、交易、成就、寻宝。\n\n冒险地图里可以采集资源、开宝箱、触发随机事件，得到的材料用来合成和建造。",
+    "preview": [
+      "media/6a6042070905f70792973169_01_creeper_intro_3x4 (1).png",
+      "media/6a6042070905f70792973169_02_creeper_features_3x4.png",
+      "media/6a6042070905f70792973169_05_hero_band_copyright_3x4.png"
+    ],
+    "icon": "media/6a6042070905f70792973169_04_creeper_icon_1x1.webp",
+    "cover": "media/6a6042070905f70792973169_03_creeper_cover_3x2.png",
+    "author": [
+      {
+        "name": "QAZWSXEDCRFVTGB0",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "2.0.1",
+      "file_name": "downloads/6a6042070905f70792973169_饲养苦力怕_小米手环10_2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "2.0.1",
+      "file_name": "downloads/6a6042070905f70792973169_饲养苦力怕_小米手环10_2.0.1.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
